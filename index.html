@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Moin Ul Hassan Portfolio</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Muhammad Moin Ul Hassan · Senior Mobile Engineer">
+<meta property="og:description" content="Open to senior iOS and mobile roles. Latest: the Black Friday 2026 sale, built on iOS, Android, web and backend in under four weeks.">
+<meta property="og:image" content="thumb.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Senior Mobile Engineer, iOS first and shipping on Android, web and backend. Latest: the Black Friday 2026 sale, built on iOS, Android, web and backend in under four weeks.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600&display=swap" rel="stylesheet">
+<style>
+/* VOICE a senior engineer's personal site, shared on LinkedIn: confident, exact, easy to skim
+   IDEA an engineering datasheet for one engineer: cobalt title strip, rated figures, exact ruled panels
+   PICTURE four rated results in the strip, the latest launch as a dated route, one-ink drawings per project, a launch timeline
+   COLOUR white ground, near-black ink, cobalt #1240e0 strip and marks, pale #eef2ff zones; night #0a0d18
+   TYPE Space Grotesk 600 for display + Inter for text
+   LAYOUT nav row; cobalt strip with name left, results right; latest project in full; projects alternate drawing and text; phone stacks everything */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0b0d12,#e8ecfa);--soft:light-dark(#4a5164,#a7afc7);--zone:light-dark(#eef2ff,#111831);--rule:light-dark(#d4daef,#28325a);--co:light-dark(#1240e0,#6888ff);--co2:light-dark(#93a9f2,#34489e);--strip:light-dark(#1240e0,#10298c);--artbg:var(--zone)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3,.fg b,.big b{font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-weight:600;letter-spacing:-.02em;line-height:1.05;text-wrap:balance;margin:0}
+h1{font-size:clamp(38px,5vw,52px)}
+h2{font-size:clamp(26px,3vw,32px)}
+h3{font-size:22px;line-height:1.15}
+h4{font-size:16px;font-weight:600;margin:18px 0 6px}
+p{margin:0;text-wrap:pretty}
+a{color:var(--co);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--co);outline-offset:3px}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1240px;margin:0 auto}
+.zone{background:var(--zone);--artbg:var(--bg)}
+.lead{color:var(--soft);max-width:68ch;margin-top:10px}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 22px;padding:2px max(5vw,16px);background:var(--bg);border-bottom:1px solid var(--rule);z-index:5}
+nav b{font:600 18px "Space Grotesk",Inter,sans-serif;margin-right:auto;padding:10px 0}
+nav a{color:var(--ink);text-decoration:none;font-size:15px;padding:12px 0}
+nav a:hover{color:var(--co)}
+@media(min-width:900px){nav{position:sticky;top:0}}
+@media(max-width:600px){nav{flex-wrap:nowrap;overflow-x:auto;gap:0 18px}nav b{display:none}nav a{flex:none}}
+.strip{background:var(--strip);color:#fff}
+.strip a{color:#fff}
+.strip a:focus-visible{outline-color:#fff}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:end}
+.avail{display:inline-flex;align-items:center;gap:8px;margin:0 0 18px;padding:5px 14px 5px 12px;border:1px solid rgba(255,255,255,.6);border-radius:99px;font-size:15px;font-weight:500}
+.avail i{width:9px;height:9px;border-radius:50%;background:#6ee7a8;box-shadow:0 0 0 3px rgba(110,231,168,.25)}
+.role{font-size:20px;line-height:1.4;margin-top:14px;max-width:44ch}
+.where{margin-top:8px;color:rgba(255,255,255,.88)}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid rgba(255,255,255,.7);border-radius:4px;text-decoration:none;font-weight:500;overflow-wrap:anywhere}
+.btn:hover{background:rgba(255,255,255,.14)}
+.strip .btn.solid{background:#fff;color:#1240e0;border-color:#fff}
+.strip .btn.solid:hover{background:#e3eaff}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:rgba(255,255,255,.32);border:1px solid rgba(255,255,255,.32)}
+.fg{background:var(--strip);padding:16px 18px 18px;text-decoration:none}
+.fg b{display:block;font-size:clamp(36px,4.2vw,52px);line-height:1;white-space:nowrap;font-variant-numeric:tabular-nums}
+.fg span{display:block;margin-top:8px;font-size:15px;line-height:1.35;color:rgba(255,255,255,.9)}
+a.fg:hover span{text-decoration:underline}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}.figs{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:600px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.art{display:block;width:100%;height:auto;aspect-ratio:4/3;background:var(--artbg);border:1px solid var(--rule);border-radius:6px}
+.art rect,.art circle{fill:var(--co)}
+.art path{fill:none;stroke:var(--co);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.art .f{fill:var(--co);stroke:none}
+.art .ring{fill:var(--artbg);stroke:var(--co);stroke-width:3}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.chips li{font-size:14px;padding:3px 10px;border:1px solid var(--rule);border-radius:99px;color:var(--soft);white-space:nowrap;background:var(--bg)}
+.chips li:first-child{color:var(--ink);border-color:var(--co)}
+.feat,.cs{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,3.5vw,48px);align-items:start}
+.side{display:grid;gap:12px}
+.cs>h3{grid-column:1/-1;margin-bottom:-6px}
+#latest h2{margin-bottom:24px;max-width:30ch}
+.big{background:var(--strip);color:#fff;border-radius:6px;padding:16px 18px 18px}
+.big b{display:block;font-size:clamp(40px,5vw,56px);line-height:1}
+.big span{display:block;margin-top:8px;font-size:15px;line-height:1.35;color:rgba(255,255,255,.9)}
+.txt .ctx{font-size:17px;margin-top:10px}
+.txt ul{margin:0;padding-left:20px;display:grid;gap:6px;color:var(--soft)}
+.txt p.sub{color:var(--soft)}
+.res{margin-top:14px}
+.route-h{font-size:20px;margin-top:clamp(32px,4vw,48px)}
+.route{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}
+.route li{position:relative;padding:30px 16px 0 0}
+.route li::before{content:"";position:absolute;top:8px;left:0;right:0;height:2px;background:var(--co)}
+.route li::after{content:"";position:absolute;top:1px;left:0;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--co)}
+.route li:last-child::before{display:none}
+.route li:last-child::after{background:var(--co)}
+.route time{display:block;font-weight:600;font-size:15px;white-space:nowrap}
+.route span{display:block;color:var(--soft);font-size:15px;line-height:1.4;margin-top:4px}
+.cs-list{display:grid;gap:clamp(36px,5vw,64px);margin-top:32px}
+.cs:nth-child(even){grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.cs:nth-child(even) .side{order:2}
+@media(max-width:900px){.route{grid-template-columns:minmax(0,1fr)}.route li{padding:0 0 18px 32px}.route li::before{top:16px;bottom:0;left:7px;right:auto;width:2px;height:auto}.route li::after{top:2px}}
+@media(max-width:760px){.feat,.cs,.cs:nth-child(even){grid-template-columns:minmax(0,1fr)}.cs:nth-child(even) .side{order:0}.art{aspect-ratio:auto;height:clamp(180px,48vw,280px)}}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.box{background:var(--artbg);border:1px solid var(--rule);border-radius:6px;padding:18px 20px 20px}
+.box h3{font-size:18px}
+.box .when{font-size:14px;color:var(--soft);margin-top:4px}
+.box p:last-child{margin-top:10px;color:var(--soft)}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 36px;margin-top:28px}
+.how div{border-top:1px solid var(--rule);padding-top:14px}
+.how h3{font-size:18px}
+.how p{color:var(--soft);margin-top:8px}
+@media(max-width:900px){.grid3,.how{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid3,.how{grid-template-columns:minmax(0,1fr)}}
+.tl{margin-top:24px}
+.tl-row{display:grid;grid-template-columns:minmax(0,18rem) minmax(0,1fr);gap:2px 18px;align-items:center;min-height:34px}
+.tl-lane{margin-top:18px;padding:8px 0 4px;border-top:1px solid var(--rule);font:600 15px/1.3 "Space Grotesk",Inter,sans-serif}
+.tl-name{font-size:15px;line-height:1.3;padding:3px 0}
+.tl-name a{color:var(--ink);text-decoration-color:var(--co2)}
+.tl-name small{display:block;font-size:14px;color:var(--soft)}
+.tl-track{position:relative;height:30px;background:var(--grid)}
+.tl-track i{position:absolute;top:9px;height:12px;border-radius:3px;background:var(--co2)}
+.tl-track i.key{background:var(--co)}
+.tl-track i.approx{background:none;border:1.5px dashed var(--co)}
+.tl-track b{position:absolute;top:6px;width:3px;height:18px;border-radius:2px;background:var(--ink)}
+.tl-axis{container-type:inline-size;height:22px;background:none}
+.tl-axis span{position:absolute;top:0;transform:translateX(-50%);font-size:14px;color:var(--soft);white-space:nowrap}
+.tl-axis span.s0{transform:none}
+@container (max-width:620px){.tl-axis .q{display:none}}
+@container (min-width:621px){.tl-axis .y{display:none}}
+.key-note{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:14px;font-size:14px;color:var(--soft)}
+.key-note i{display:inline-block;width:22px;height:10px;border-radius:3px;margin-right:6px;background:var(--co)}
+.key-note i.l{background:var(--co2)}
+.key-note i.d{background:none;border:1.5px dashed var(--co)}
+.key-note i.t{width:3px;height:14px;background:var(--ink);vertical-align:-2px}
+@media(max-width:600px){.tl-row{grid-template-columns:minmax(0,1fr);padding:4px 0}.tl-row.axis .tl-name{display:none}}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:11px 14px 11px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+th{width:10em;white-space:nowrap;font-weight:600}
+.end{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 40px;align-items:end}
+.end .cta{margin-top:0}
+@media(max-width:760px){.end{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<nav aria-label="Sections"><b>Moin Ul Hassan</b><a href="#latest">Latest</a><a href="#projects">Projects</a><a href="#timeline">Timeline</a><a href="#how">How I work</a><a href="#contact">Contact</a></nav>
+
+<header class="strip band">
+  <div class="in hero">
+    <div>
+      <p class="avail"><i></i>Open to senior iOS and mobile roles</p>
+      <h1>Muhammad Moin Ul Hassan</h1>
+      <p class="role">Senior Mobile Engineer, most recently at Mindvalley, where I owned the iOS app for my product team and shipped the same features on Android, web and backend.</p>
+      <p class="where">Based in Kuala Lumpur. At Mindvalley from October 2024 to December 2026.</p>
+      <div class="cta">
+        <a class="btn solid" href="mailto:rajput.moin95@gmail.com">rajput.moin95@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/moin-ul-hassan-ab701213b">LinkedIn</a>
+        <a class="btn" href="https://moinulhassan.medium.com">Medium</a>
+      </div>
+    </div>
+    <div class="figs" aria-label="Key results">
+      <a class="fg" href="#latest"><b data-n="4" data-end="&lt;">&lt;4</b><span>weeks to build the Black Friday 2026 sale on iOS, Android, web and backend</span></a>
+      <a class="fg" href="#referrals"><b data-n="80" data-s="%+">80%+</b><span>revenue increase in the first month of in-app referrals</span></a>
+      <a class="fg" href="#reliability"><b data-n="70" data-p="~" data-s="%">~70%</b><span>fewer crashing sessions on iOS</span></a>
+      <a class="fg" href="#streaks"><b data-n="0.5" data-from="10" data-d="1" data-end="&lt;" data-s="%">&lt;0.5%</b><span>streak calculation errors, down from 10%</span></a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="band" id="latest">
+  <div class="in">
+    <h2>Latest project: Black Friday 2026 on every platform, in under four weeks</h2>
+    <div class="feat">
+      <div class="side">
+        <svg class="art" data-a="tag" viewBox="0 0 400 300" aria-hidden="true"></svg>
+        <div class="big"><b>4 platforms</b><span>iOS, Android, web and backend, all built in under four weeks</span></div>
+        <ul class="chips"><li>Oct–Nov 2026</li><li>iOS</li><li>Android</li><li>Web</li><li>Backend</li></ul>
+      </div>
+      <div class="txt">
+        <p class="ctx">I built the sale in both apps and on the web, plus the backend rules behind it.</p>
+        <h4>The problem</h4>
+        <p class="sub">The sale had to launch on three apps at once, with new store products, prices that differ by country, and purchase flows that had to hold up in the busiest shopping week of the year.</p>
+        <h4>What I built</h4>
+        <ul>
+          <li>iOS first: the sale paywall, nudges at entry points and a banner on the home screen, purchases of the new sale products, analytics events, and the offer on masterclass sales pages.</li>
+          <li>The same experience on Android, including the sale sheet after a meditation.</li>
+          <li>Backend and web: each app build only receives the sale products it supports, and the web sales pages show the right sale prices.</li>
+          <li>Analytics with the same names on iOS, Android and web, so the team could follow a member from seeing the offer to buying it.</li>
+          <li>Smoother moments right after a purchase: access unlocks at once and upsells disappear straight away.</li>
+          <li>Everything behind kill-switch flags, so any part of the sale could be switched off without an app update.</li>
+        </ul>
+      </div>
+    </div>
+    <h3 class="route-h">How the launch came together</h3>
+    <ol class="route">
+      <li><time>26–27 Oct</time><span>iOS sale paywall, entry-point nudges and a home-screen banner</span></li>
+      <li><time>27 Oct</time><span>Backend sends the sale products only to app builds that support them</span></li>
+      <li><time>28–29 Oct</time><span>Android paywall, nudges and purchases; iOS purchases go live</span></li>
+      <li><time>30 Oct</time><span>Shared analytics and the masterclass offer on both apps</span></li>
+      <li><time>3 Nov</time><span>Access unlocks the moment a purchase completes</span></li>
+      <li><time>11–20 Nov</time><span>Web sale pricing, and no upsells right after buying</span></li>
+      <li><time>27 Nov</time><span>Black Friday, with the sale running on iOS, Android and web</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band zone" id="projects">
+  <div class="in">
+    <h2>Five more projects, newest first</h2>
+    <p class="lead">What was wrong, what I built and how it turned out. Platforms are listed under each drawing.</p>
+    <div class="cs-list">
+
+      <article class="cs" id="reliability">
+        <h3>About 70% fewer crashing sessions on iOS</h3>
+        <div class="side"><svg class="art" data-a="wave" viewBox="0 0 400 300" aria-hidden="true"></svg><ul class="chips"><li>Jul–Sep 2026</li><li>iOS</li></ul></div>
+        <div class="txt">
+          <p class="ctx">I led quality work on both versions of the meditation player, which contributed to that drop.</p>
+          <h4>The problem</h4>
+          <p class="sub">Members reported meditations pausing mid-session. In the older player, playback didn't recover after a stall. The new audio player was rolling out behind a flag and needed deeper tests.</p>
+          <h4>What I built</h4>
+          <ul>
+            <li>306 tests for the new audio player across 24 test classes, about 91% coverage of its non-view code, after refactoring it so its dependencies could be swapped in tests.</li>
+            <li>A four-part reliability series for the older player: recover from stalls, pause the background track when the voice track stalls, tear down observers instead of piling them up, and recover from fatal errors without losing the listener's place.</li>
+            <li>Explicit, tunable buffering, and lighter MP3 audio in place of WAV.</li>
+            <li>Clearer failures: playback recovers where it can and tells the listener what happened.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="cs" id="streaks">
+        <h3>Streaks: errors down from 10% to under 0.5%, then on every platform</h3>
+        <div class="side"><svg class="art" data-a="streak" viewBox="0 0 400 300" aria-hidden="true"></svg><ul class="chips"><li>2025–2026</li><li>iOS</li><li>Android</li><li>Web</li><li>Backend</li></ul></div>
+        <div class="txt">
+          <p class="ctx">I rewrote the streak calculation, and later made starting a lesson count toward a streak everywhere.</p>
+          <h4>The problem</h4>
+          <p class="sub">Streaks are the app's daily habit loop, and they were wrong one time in ten. A lesson also counted only once a member finished it.</p>
+          <h4>What I built</h4>
+          <ul>
+            <li>Took ownership of the streak logic and rewrote it.</li>
+            <li>Made sure meditation streaks are recorded when the app goes to the background.</li>
+            <li>Rebuilt streaks on the profile on a new API: a weekly calendar driven by server dates and a longest-streak view.</li>
+            <li>Designed a “lesson started” GraphQL mutation and database table in Elixir, then shipped it in the iOS, Android and web apps, with tests on the backend and every client, so all three apps agree on what counts.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="cs" id="eve">
+        <h3>Bringing Eve, Mindvalley's AI assistant, into the iOS app</h3>
+        <div class="side"><svg class="art" data-a="eve" viewBox="0 0 400 300" aria-hidden="true"></svg><ul class="chips"><li>2025–2026</li><li>iOS</li></ul></div>
+        <div class="txt">
+          <p class="ctx">A run of AI features, from a new member's first minutes to daily reflection.</p>
+          <h4>What I built</h4>
+          <ul>
+            <li>Eve onboarding for new members right after sign-up, behind a feature flag and with event tracking.</li>
+            <li>Goals: a goals list, an update flow and a “set goals” banner on the home screen.</li>
+            <li>Eve's recommendations on the home screen with content drawers, and a paginated “My recommendations” shelf.</li>
+            <li>A scrollable AI assistant toolbar inside programs, including “Learn with Eve”.</li>
+            <li>Reflect with Eve: the reflection screens, their API and a “more like this” section.</li>
+          </ul>
+          <p class="res"><b>Result:</b> each piece shipped end to end and on schedule.</p>
+        </div>
+      </article>
+
+      <article class="cs" id="video">
+        <h3>A new video player, lesson autoplay and video meditations</h3>
+        <div class="side"><svg class="art" data-a="video" viewBox="0 0 400 300" aria-hidden="true"></svg><ul class="chips"><li>Dec 2025–May 2026</li><li>iOS</li></ul></div>
+        <div class="txt">
+          <p class="ctx">I moved lesson video to a new player and built autoplay and video meditations on top of it.</p>
+          <h4>What I built</h4>
+          <ul>
+            <li>Lesson autoplay: a countdown that moves to the next lesson, marks the current one complete and offers a replay, with analytics.</li>
+            <li>A new video player for lessons, built on Bitmovin: picture-in-picture, continue watching, landscape, downloaded videos and autoplay.</li>
+            <li>Fewer playback errors: HLS streams first with an MP4 fallback, plus automatic retries.</li>
+            <li>Video meditations: a full-screen SwiftUI player on the same engine, with portrait and landscape assets, favourites, deep links and tracking.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="cs" id="referrals">
+        <h3>In-app referrals: 80%+ more revenue in the first month</h3>
+        <div class="side"><svg class="art" data-a="refer" viewBox="0 0 400 300" aria-hidden="true"></svg><ul class="chips"><li>Apr–Jul 2025</li><li>iOS</li><li>Android</li></ul></div>
+        <div class="txt">
+          <p class="ctx">The membership referral program drove that increase within the first month of its app-wide rollout.</p>
+          <h4>The problem</h4>
+          <p class="sub">Members had no way to invite friends from the app. The program needed a complete in-app flow on iOS and Android, with a reward for both the member and the friend they invite.</p>
+          <h4>What I built</h4>
+          <ul>
+            <li>Owned delivery on iOS and refined the requirements with product.</li>
+            <li>Referral entry points across the app, a referral screen with empty and error states, and the API work behind each member's link, the friends they referred and the rewards they earned.</li>
+            <li>Sharing through the native share sheet or a copied link, deep links that open the referral screen (from push notifications too), translations and analytics events.</li>
+            <li>Tracking for failed membership purchases, so the team could see and fix checkout errors.</li>
+            <li>On Android: the instructions screen, deep links, and a fix so only friends who actually bought a membership show in the referred list.</li>
+          </ul>
+          <p class="res"><b>Also:</b> delivered on schedule, and proactive QA kept downstream bugs low.</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="band" id="more">
+  <div class="in">
+    <h2>More launches</h2>
+    <div class="grid3">
+      <div class="box"><h3>The Liquid Glass launch</h3><p class="when">Aug 2026</p><p>Picked up and launched v10.0, the Liquid Glass redesign of the Mindvalley iOS app, and fixed iOS 26 regressions around it, including an iPad launch crash.</p></div>
+      <div class="box"><h3>Infinite Shorts</h3><p class="when">Apr – Jul 2026</p><p>Paginated, endless Shorts with likes, tap-to-seek and an iPad layout. Prefetching the next videos removed a 600–1,200 ms black gap between swipes.</p></div>
+      <div class="box"><h3>Background listening</h3><p class="when">Apr – May 2026</p><p>Progressive tracking so listening time, timers and streaks keep counting while the app is in the background.</p></div>
+      <div class="box"><h3>A steadier app</h3><p class="when">Dec 2025 – Feb 2026</p><p>Cleared a wave of production issues, including in parts of the app new to me such as sign-in: members who open the app offline now stay signed in and keep access to their downloads. Stability rose, negative feedback dropped and the app rating improved.</p></div>
+      <div class="box"><h3>Authors in Programs</h3><p class="when">Nov – Dec 2025</p><p>An authors collection in the Programs tab, backed by a new authors API.</p></div>
+      <div class="box"><h3>In-app sales page</h3><p class="when">Feb – Mar 2025</p><p>A redesigned in-app sales page with updated pricing and a proper loading state.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band zone" id="timeline">
+  <div class="in">
+    <h2>Something shipped every quarter since early 2025</h2>
+    <p class="lead">Each bar runs from the first to the last merge of that work, and everything is iOS unless noted. Solid bars carry a measured result.</p>
+    <div class="tl" id="tl"></div>
+    <div class="key-note"><span><i></i>Measured result</span><span><i class="l"></i>Shipped</span><span><i class="d"></i>Exact dates not recorded</span><span><i class="t"></i>An iOS release I ran</span></div>
+  </div>
+</section>
+
+<section class="band" id="how">
+  <div class="in">
+    <h2>How I work</h2>
+    <div class="how">
+      <div><h3>AI-native engineering</h3><p>I built the iOS repo's AI code review: two read-only reviewer agents, one judging correctness and one judging architecture with a risk score, run on pull requests from GitHub Actions. I keep the repo's agent instructions current and write agent context into PRs for reviewers.</p></div>
+      <div><h3>Release lead</h3><p>Ran 17 iOS releases, from v9.2.4 to v10.0.17, including the v10.0 Liquid Glass launch and the hotfix that followed it.</p></div>
+      <div><h3>Tests as a habit</h3><p>306 tests for the new audio player, end-to-end tests for series playback and lesson starts, and integration tests for the meditation player.</p></div>
+      <div><h3>Observability</h3><p>User IDs on network error logs in Crashlytics, so a failure traces back to the member who reported it. Clear playback errors, and analytics events with every launch.</p></div>
+      <div><h3>Safe rollouts</h3><p>Launches go out behind feature flags or kill switches, plus a debug menu to flip any flag on a device without a rebuild.</p></div>
+      <div><h3>Decisions written down</h3><p>ADRs that set the team's direction, including Domain-Driven Design as the app architecture, and proposals on observability and release confidence. Quick code reviews that help teammates ship.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band zone" id="stack">
+  <div class="in">
+    <h2>What I used at Mindvalley</h2>
+    <div class="scroll" style="margin-top:20px"><table><tbody>
+      <tr><th>iOS</th><td>Swift, SwiftUI, UIKit, AVFoundation, StoreKit, XCTest</td></tr>
+      <tr><th>Video</th><td>Bitmovin, HLS</td></tr>
+      <tr><th>Android</th><td>Kotlin</td></tr>
+      <tr><th>Web</th><td>Vue, TypeScript</td></tr>
+      <tr><th>Backend</th><td>Elixir, GraphQL</td></tr>
+      <tr><th>Product and data</th><td>Amplitude feature flags and analytics, Segment, Braze, RevenueCat, Crashlytics, PostHog</td></tr>
+      <tr><th>AI and CI</th><td>Claude Code skills and subagents, GitHub Actions</td></tr>
+    </tbody></table></div>
+  </div>
+</section>
+
+<section class="strip band" id="contact">
+  <div class="in end">
+    <div><h2>Let's talk</h2><p class="role">I'm open to senior iOS and mobile roles. If you're hiring, or want to hear more about any of this work, email is the fastest way to reach me.</p></div>
+    <div class="cta">
+      <a class="btn solid" href="mailto:rajput.moin95@gmail.com">rajput.moin95@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/moin-ul-hassan-ab701213b">LinkedIn</a>
+      <a class="btn" href="https://moinulhassan.medium.com">Medium</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<script>
+{
+const M='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ');
+const ym=s=>{const [y,m]=s.split('-').map(Number);return [y,m]};
+const span=(a,b,kind)=>{if(kind==='approx')return 'during 2025';const [y1,m1]=ym(a),[y2,m2]=ym(b);if(y1===y2&&m1===m2)return M[m1-1]+' '+y1;if(y1===y2)return M[m1-1]+'–'+M[m2-1]+' '+y1;return M[m1-1]+' '+y1+' – '+M[m2-1]+' '+y2};
+/* lane, name, first merge, last merge, platforms beyond iOS, link, kind */
+const TL=[
+['Revenue and growth','In-app sales page redesign','2025-02-26','2025-03-27','','',''],
+['Revenue and growth','Referral program','2025-04-14','2025-07-02','Android','#referrals','key'],
+['Revenue and growth','Black Friday 2026','2026-10-26','2026-11-20','Android, web, backend','#latest',''],
+['AI features','Eve onboarding and goals','2025-07-28','2025-09-23','','#eve',''],
+['AI features','AI assistant toolbar','2025-11-19','2025-11-20','','#eve',''],
+['AI features','Eve recommendations shelf','2026-08-14','2026-08-17','','#eve',''],
+['AI features','Reflect with Eve','2026-09-11','2026-09-28','','#eve',''],
+['Video and content','Authors in Programs','2025-11-03','2025-12-08','','',''],
+['Video and content','Lesson autoplay','2025-12-16','2026-01-11','','#video',''],
+['Video and content','New video player','2026-02-23','2026-03-25','','#video',''],
+['Video and content','Infinite Shorts','2026-04-01','2026-07-02','','',''],
+['Video and content','Video meditations','2026-04-29','2026-05-29','','#video',''],
+['Video and content','New audio player','2026-05-28','2026-08-07','','#reliability',''],
+['Reliability','Stability push','2025-12-02','2026-02-19','','','key'],
+['Reliability','Background listening','2026-04-02','2026-05-07','','',''],
+['Reliability','Meditation player reliability','2026-07-24','2026-09-17','','#reliability','key'],
+['Streaks','Streak calculation rewrite','2025-04-01','2025-10-01','','#streaks','approx'],
+['Streaks','Streaks in profile','2026-07-03','2026-08-21','','#streaks',''],
+['Streaks','Lesson starts count toward streaks','2026-09-30','2026-10-08','Android, web, backend','#streaks',''],
+['Platform and tooling','Liquid Glass launch (v10.0)','2026-08-05','2026-08-13','','',''],
+['Platform and tooling','AI code review in CI','2026-09-02','2026-09-24','','#how','']];
+const REL=[['9.2.4','2025-08-05'],['9.2.11','2025-10-29'],['9.2.16','2025-12-23'],['9.2.23','2026-02-18'],['9.2.32','2026-04-22'],['9.2.35','2026-05-05'],['9.2.39','2026-06-05'],['9.3.2','2026-07-10'],['10.0.0','2026-08-06'],['10.0.2','2026-08-13'],['10.0.6','2026-09-15'],['10.0.9','2026-10-09'],['10.0.12','2026-10-28'],['10.0.13','2026-11-05'],['10.0.14','2026-11-12'],['10.0.16','2026-11-27'],['10.0.17','2026-12-02']];
+const T0=Date.parse('2025-01-01'),T1=Date.parse('2027-01-01');
+const pos=d=>(Date.parse(d)-T0)/(T1-T0)*100;
+const day=s=>{const [y,m,d]=s.split('-').map(Number);return d+' '+M[m-1]+' '+y};
+const Q=['2025-01-01','2025-04-01','2025-07-01','2025-10-01','2026-01-01','2026-04-01','2026-07-01','2026-10-01'];
+const tl=document.getElementById('tl');
+tl.style.setProperty('--grid','linear-gradient(90deg,transparent 0,'+Q.slice(1).map(q=>{const p=pos(q).toFixed(2);return `transparent calc(${p}% - .5px),var(--rule) calc(${p}% - .5px),var(--rule) calc(${p}% + .5px),transparent calc(${p}% + .5px)`}).join(',')+',transparent 100%)');
+const axis='<div class="tl-row axis"><div class="tl-name"></div><div class="tl-track tl-axis">'+Q.map((q,i)=>{const [y,m]=ym(q);const s0=i?'':' s0';return `<span class="q${s0}" style="left:${pos(q).toFixed(2)}%">${M[m-1]} ${y}</span>`+(m===1?`<span class="y${s0}" style="left:${pos(q).toFixed(2)}%">${y}</span>`:'')}).join('')+'</div></div>';
+let lane='',html=axis;
+for(const [ln,name,a,b,plat,href,kind] of TL){
+  if(ln!==lane){lane=ln;html+=`<div class="tl-lane">${ln}</div>`}
+  const l=pos(a),w=Math.max(0,pos(b)-l),label=href?`<a href="${href}">${name}</a>`:name;
+  html+=`<div class="tl-row"><div class="tl-name">${label}<small>${span(a,b,kind)}${plat?', plus '+plat:''}</small></div><div class="tl-track"><i class="${kind}" style="left:${l.toFixed(2)}%;width:max(${w.toFixed(2)}%,6px)" title="${name}: ${span(a,b,kind)}"></i></div></div>`;
+}
+html+='<div class="tl-lane">Releases</div><div class="tl-row"><div class="tl-name">iOS releases I ran<small>17 releases, v9.2.4 to v10.0.17</small></div><div class="tl-track">'+REL.map(([v,d])=>`<b style="left:calc(${pos(d).toFixed(2)}% - 1.5px)" title="v${v}, ${day(d)}"></b>`).join('')+'</div></div>';
+tl.innerHTML=html;
+
+/* one-ink drawing per project */
+const ART={
+  refer:()=>'<circle cx="128" cy="112" r="30"/><path class="f" d="M74 238a54 54 0 0 1 108 0z"/><circle cx="272" cy="112" r="30" opacity=".45"/><path class="f" d="M218 238a54 54 0 0 1 108 0z" opacity=".45"/><path d="M160 86q40-52 80 0" stroke-dasharray="6 9"/><path d="M227 74l13 12-17 5"/><circle class="ring" cx="200" cy="196" r="24"/><path d="M200 183v26M187 196h26" stroke-width="4"/>',
+  tag:()=>'<defs><pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="3" height="9" opacity=".45"/></pattern></defs><path d="M72 92h188l62 58-62 58H72a14 14 0 0 1-14-14V106a14 14 0 0 1 14-14z" style="fill:url(#hatch)"/><circle class="ring" cx="272" cy="150" r="10"/><path d="M282 150c40 0 50-52 92-52" stroke-width="2.5"/><circle class="ring" cx="120" cy="124" r="13"/><circle class="ring" cx="178" cy="176" r="13"/><path d="M182 116l-66 68" stroke-width="5"/>',
+  wave:()=>{let s=11,o='';for(let i=0;i<48;i++){s=s*16807%2147483647;if(i>19&&i<28)continue;const h=24+s%1000/1000*112;o+=`<rect x="${(24+i*7.5).toFixed(1)}" y="${(150-h/2).toFixed(1)}" width="4" height="${h.toFixed(1)}" rx="2"/>`}return o+'<path d="M176 150h52" stroke-dasharray="2 7"/><path d="M170 92q32-46 64 0"/><path d="M223 85l11 8-12 5"/>'},
+  streak:()=>{let o='';for(let r=0;r<3;r++){const y=72+r*56;o+=`<rect x="66" y="${y+12}" width="${r<2?270:228}" height="6" rx="3" opacity=".3"/>`;for(let c=0;c<7;c++){const x=60+c*42;o+=r===2&&c===6?`<rect class="ring" x="${x}" y="${y}" width="30" height="30" rx="7"/><circle cx="${x+15}" cy="${y+15}" r="6"/>`:`<rect x="${x}" y="${y}" width="30" height="30" rx="7"/>`}}return o},
+  eve:()=>'<path class="f" d="M84 72h176a24 24 0 0 1 24 24v76a24 24 0 0 1-24 24H152l-40 34v-34H84a24 24 0 0 1-24-24V96a24 24 0 0 1 24-24z" opacity=".22"/><rect x="92" y="104" width="160" height="11" rx="5.5" opacity=".75"/><rect x="92" y="128" width="124" height="11" rx="5.5" opacity=".5"/><rect x="92" y="152" width="88" height="11" rx="5.5" opacity=".32"/><path class="f" d="M320 92c4 22 10 28 32 32-22 4-28 10-32 32-4-22-10-28-32-32 22-4 28-10 32-32z"/><path class="f" d="M300 182c2 11 5 14 16 16-11 2-14 5-16 16-2-11-5-14-16-16 11-2 14-5 16-16z" opacity=".55"/>',
+  video:()=>'<rect x="56" y="54" width="288" height="174" rx="16" opacity=".16"/><path class="f" d="M180 104v66l56-33z"/><rect x="82" y="204" width="236" height="6" rx="3" opacity=".3"/><rect x="82" y="204" width="152" height="6" rx="3"/><circle cx="234" cy="207" r="8"/><path d="M286 82l12 12-12 12M302 82l12 12-12 12"/>'
+};
+document.querySelectorAll('.art').forEach(el=>{el.innerHTML=ART[el.dataset.a]()});
+
+/* the one motion: results count up once on load */
+const figs=[...document.querySelectorAll('.fg b[data-n]')];
+let still=false;try{still=matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){}
+if(!still&&figs.length){
+  const t0=performance.now(),D=1200;
+  const fmt=(b,k)=>{const n=+b.dataset.n,f=+(b.dataset.from||0),d=+(b.dataset.d||0),v=f+(n-f)*k;return (k<1?(b.dataset.p||''):(b.dataset.end||b.dataset.p||''))+v.toFixed(d)+(b.dataset.s||'')};
+  const tick=now=>{const k=Math.min(1,(now-t0)/D),e=1-Math.pow(1-k,3);for(const b of figs)b.textContent=fmt(b,k<1?e:1);if(k<1)requestAnimationFrame(tick)};
+  requestAnimationFrame(tick);
+}
+}
+</script>
+</body>
+</html>
