@@ -6,25 +6,18 @@
 <title>Moin Ul Hassan Portfolio</title>
 <meta property="og:type" content="website">
 <meta property="og:title" content="Muhammad Moin Ul Hassan · Senior Mobile Engineer">
-<meta property="og:description" content="Open to senior iOS and mobile roles. Latest: the Black Friday 2026 sale, built on iOS, Android, web and backend in under four weeks.">
+<meta property="og:description" content="Open to senior roles in mobile, full-stack engineering and agentic AI. Explore Release Radar, a tool for planning regression tests, and my work at Mindvalley.">
 <meta property="og:url" content="https://moinulhassan95.github.io/">
 <meta property="og:image" content="https://moinulhassan95.github.io/thumb.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="description" content="Senior Mobile Engineer, iOS first and shipping on Android, web and backend. Latest: the Black Friday 2026 sale, built on iOS, Android, web and backend in under four weeks.">
+<meta name="description" content="Senior Mobile Engineer, iOS first and shipping on Android, web and backend. Explore Release Radar, a tool for planning regression tests, and my work at Mindvalley.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600&display=swap" rel="stylesheet">
 <style>
-/* VOICE a senior engineer's personal site, shared on LinkedIn: confident, exact, easy to skim
-   IDEA an engineering datasheet for one engineer: cobalt title strip, rated figures, exact ruled panels
-   PICTURE four rated results in the strip, the latest launch as a dated route, one-ink drawings per project, a launch timeline
-   COLOUR white ground, near-black ink, cobalt #1240e0 strip and marks, pale #eef2ff zones; night #0a0d18
-   TYPE Space Grotesk 600 for display + Inter for text
-   LAYOUT nav row; cobalt strip with name left, results right; latest project in full; projects alternate drawing and text; phone stacks everything */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0b0d12,#e8ecfa);--soft:light-dark(#4a5164,#a7afc7);--zone:light-dark(#eef2ff,#111831);--rule:light-dark(#d4daef,#28325a);--co:light-dark(#1240e0,#6888ff);--co2:light-dark(#93a9f2,#34489e);--strip:light-dark(#1240e0,#10298c);--artbg:var(--zone)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#fff;--ink:#0c2744;--soft:#405975;--zone:#f0f7ff;--rule:#cddff0;--co:#075fbe;--co2:#86bdec;--strip:#0859ac;--artbg:var(--zone)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
@@ -49,20 +42,24 @@ nav a:hover{color:var(--co)}
 .strip{background:var(--strip);color:#fff}
 .strip a{color:#fff}
 .strip a:focus-visible{outline-color:#fff}
-.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:end}
-.avail{display:inline-flex;align-items:center;gap:8px;margin:0 0 18px;padding:5px 14px 5px 12px;border:1px solid rgba(255,255,255,.6);border-radius:99px;font-size:15px;font-weight:500}
-.avail i{width:9px;height:9px;border-radius:50%;background:#6ee7a8;box-shadow:0 0 0 3px rgba(110,231,168,.25)}
-.role{font-size:20px;line-height:1.4;margin-top:14px;max-width:44ch}
-.where{margin-top:8px;color:rgba(255,255,255,.88)}
-.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid rgba(255,255,255,.7);border-radius:4px;text-decoration:none;font-weight:500;overflow-wrap:anywhere}
-.btn:hover{background:rgba(255,255,255,.14)}
-.strip .btn.solid{background:#fff;color:#1240e0;border-color:#fff}
-.strip .btn.solid:hover{background:#e3eaff}
-.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:rgba(255,255,255,.32);border:1px solid rgba(255,255,255,.32)}
-.fg{background:var(--strip);padding:16px 18px 18px;text-decoration:none}
-.fg b{display:block;font-size:clamp(36px,4.2vw,52px);line-height:1;white-space:nowrap;font-variant-numeric:tabular-nums}
-.fg span{display:block;margin-top:8px;font-size:15px;line-height:1.35;color:rgba(255,255,255,.9)}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.avail{display:inline-flex;align-items:center;gap:9px;margin-bottom:20px;font-size:15px;color:var(--co);font-weight:600}
+.avail i{flex:none;width:8px;height:8px;border-radius:50%;background:var(--co);box-shadow:0 0 0 4px #e0efff}
+.role{font-size:clamp(17px,1.4vw,20px);line-height:1.55;margin-top:16px;max-width:48ch}
+.where{margin-top:8px;color:var(--soft);font-size:15px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:9px 16px;border:1px solid #accce9;border-radius:8px;text-decoration:none;font-weight:600;font-size:15px;overflow-wrap:anywhere;background:white}
+.btn:hover{background:#e4f2ff}
+.btn.solid{background:var(--co);color:white;border-color:var(--co)}
+.btn.solid:hover{background:#054e9c}
+.strip .btn{color:#074986}
+.strip .btn.solid{background:white;border-color:white}
+.strip .btn.solid:hover{background:#e4f2ff}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:16px;overflow:hidden}
+.fg{background:#f6faff;padding:clamp(14px,1.8vw,26px);text-decoration:none}
+.fg:hover{background:#eaf5ff}
+.fg b{display:block;font-size:clamp(34px,3.6vw,50px);line-height:1;white-space:nowrap;font-variant-numeric:tabular-nums}
+.fg span{display:block;margin-top:10px;font-size:15px;line-height:1.5;color:var(--soft)}
 a.fg:hover span{text-decoration:underline}
 @media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}.figs{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:600px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -139,18 +136,38 @@ th{width:10em;white-space:nowrap;font-weight:600}
 .end{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 40px;align-items:end}
 .end .cta{margin-top:0}
 @media(max-width:760px){.end{grid-template-columns:minmax(0,1fr)}}
+nav b{color:var(--co)}
+nav{padding-block:7px}
+#release-radar{border-block:1px solid var(--rule)}
+.radar{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(24px,4vw,56px);align-items:center}
+.eyebrow{color:var(--co);font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;margin-bottom:12px}
+.radar h2{font-size:clamp(34px,3.3vw,46px)}
+.radar .lead{font-size:17px;line-height:1.65}
+.radar .chips{margin-top:18px}
+.report{background:white;border:1px solid #bed8ef;padding:clamp(18px,2vw,30px);border-radius:16px;box-shadow:0 12px 28px #1847770c}
+.report-head,.match{display:flex;gap:12px;align-items:center}
+.report-head{margin-bottom:20px}
+.report-head svg{width:54px;flex:none}
+.report-head b{display:block;font-size:18px}
+.report-head span,.match span{color:var(--soft);font-size:14px}
+.match{border-top:1px solid #dae8f5;padding:14px 0;justify-content:space-between;font-size:15px;font-weight:600}
+.match:last-child{padding-bottom:0}
+.match span{font-family:ui-monospace,monospace;font-size:13px;color:#0758a8;background:var(--zone);padding:4px 8px;border-radius:5px;overflow-wrap:anywhere}
+@media(max-width:900px){.radar{grid-template-columns:1fr}.radar .lead{max-width:62ch}}
+@media(max-width:600px){nav{gap:8px;justify-content:space-between}nav a{font-size:14px}nav a[href="#how"]{display:none}.fg span{font-size:14px}.match{flex-wrap:wrap;gap:6px}.report-head b{font-size:16px}.btn{padding-inline:13px}.hero .cta .solid{width:100%}.hero .cta a:not(.solid){flex:1}.report-head svg{width:42px}}
+@media(max-width:360px){nav a{font-size:13px}nav{padding-inline:12px}}
 </style>
 </head>
 <body>
-<nav aria-label="Sections"><b>Moin Ul Hassan</b><a href="#latest">Latest</a><a href="#projects">Projects</a><a href="#timeline">Timeline</a><a href="#how">How I work</a><a href="#contact">Contact</a></nav>
+<nav aria-label="Sections"><b>Moin Ul Hassan</b><a href="#release-radar">Release Radar</a><a href="#projects">Projects</a><a href="#timeline">Timeline</a><a href="#how">How I work</a><a href="#contact">Contact</a></nav>
 
-<header class="strip band">
+<header class="band">
   <div class="in hero">
     <div>
-      <p class="avail"><i></i>Open to senior iOS and mobile roles</p>
+      <p class="avail"><i></i>Open to senior roles in mobile, full-stack engineering and agentic AI</p>
       <h1>Muhammad Moin Ul Hassan</h1>
-      <p class="role">Senior Mobile Engineer, most recently at Mindvalley, where I owned the iOS app for my product team and shipped the same features on Android, web and backend.</p>
-      <p class="where">At Mindvalley from October 2024 to December 2026.</p>
+      <p class="role">I’m a Senior Mobile Engineer at Mindvalley. I own my team’s iOS app, ship features across Android, web and backend services, and build AI agents for code review.</p>
+      <p class="where">Mindvalley · October 2024 – Present</p>
       <div class="cta">
         <a class="btn solid" href="mailto:rajput.moin95@gmail.com">rajput.moin95@gmail.com</a>
         <a class="btn" href="https://www.linkedin.com/in/muhammad-moin-ul-hassan-ab701213b/">LinkedIn</a>
@@ -167,9 +184,38 @@ th{width:10em;white-space:nowrap;font-weight:600}
 </header>
 
 <main>
+<section class="band zone" id="release-radar">
+  <div class="in radar">
+    <div>
+      <p class="eyebrow">Featured project · Developer tools</p>
+      <h2>Release Radar</h2>
+      <p class="lead">After leading 17 iOS releases at Mindvalley, I wanted a better way to decide what to retest before sign-off.</p>
+      <p class="lead">I built Release Radar to compare two GitHub tags or commits, trace changes to affected features, and suggest regression tests. Each suggestion shows the evidence behind it.</p>
+      <ul class="chips"><li>TypeScript</li><li>React</li><li>GitHub API</li></ul>
+      <div class="cta">
+        <a class="btn solid" href="https://moinulhassan95.github.io/release-radar/">Try the demo ↗</a>
+        <a class="btn" href="https://github.com/moinulhassan95/release-radar">View on GitHub ↗</a>
+      </div>
+    </div>
+    <div class="report">
+      <div class="report-head">
+        <svg viewBox="0 0 60 60" aria-hidden="true">
+          <g fill="none" stroke="#70b4f4" stroke-width="1.5"><circle cx="30" cy="30" r="27"/><circle cx="30" cy="30" r="18"/><circle cx="30" cy="30" r="9"/><path d="M3 30h54M30 3v54"/></g>
+          <path d="M30 30V3a27 27 0 0 1 22 11Z" fill="#b5ddff"/><path d="m30 30 22-16" stroke="#075fbe" stroke-width="2.5"/>
+          <g fill="#075fbe"><circle cx="30" cy="30" r="3"/><circle cx="18" cy="18" r="3"/><circle cx="42" cy="38" r="3"/></g>
+        </svg>
+        <div><b>Demo comparison</b><span>v1.0.0 → v1.7.0 · 16 files changed</span></div>
+      </div>
+      <div class="match">Authentication <span>Login.ts</span></div>
+      <div class="match">Video playback <span>VideoPlayer.swift</span></div>
+      <div class="match">Audio playback <span>AudioPlayer.kt</span></div>
+      <div class="match">Payments and checkout <span>Checkout.ts</span></div>
+    </div>
+  </div>
+</section>
 <section class="band" id="latest">
   <div class="in">
-    <h2>Latest project: Black Friday 2026 on every platform, in under four weeks</h2>
+    <h2>Black Friday 2026 on four platforms in under four weeks</h2>
     <div class="feat">
       <div class="side">
         <svg class="art" data-a="tag" viewBox="0 0 400 300" aria-hidden="true"></svg>
@@ -206,7 +252,7 @@ th{width:10em;white-space:nowrap;font-weight:600}
 
 <section class="band zone" id="projects">
   <div class="in">
-    <h2>Five more projects, newest first</h2>
+    <h2>More work at Mindvalley</h2>
     <p class="lead">What was wrong, what I built and how it turned out. Platforms are listed under each drawing.</p>
     <div class="cs-list">
 
@@ -338,7 +384,7 @@ th{width:10em;white-space:nowrap;font-weight:600}
 
 <section class="band zone" id="stack">
   <div class="in">
-    <h2>What I used at Mindvalley</h2>
+    <h2>What I use at Mindvalley</h2>
     <div class="scroll" style="margin-top:20px"><table><tbody>
       <tr><th>iOS</th><td>Swift, SwiftUI, UIKit, AVFoundation, StoreKit, XCTest</td></tr>
       <tr><th>Video</th><td>Bitmovin, HLS</td></tr>
@@ -353,7 +399,7 @@ th{width:10em;white-space:nowrap;font-weight:600}
 
 <section class="strip band" id="contact">
   <div class="in end">
-    <div><h2>Let's talk</h2><p class="role">I'm open to senior iOS and mobile roles. If you're hiring, or want to hear more about any of this work, email is the fastest way to reach me.</p></div>
+    <div><h2>Let's talk</h2><p class="role">I’m open to senior engineering roles across mobile, full-stack development and agentic AI. My strongest background is in iOS. If you’re hiring or curious about my work, email is the fastest way to reach me.</p></div>
     <div class="cta">
       <a class="btn solid" href="mailto:rajput.moin95@gmail.com">rajput.moin95@gmail.com</a>
       <a class="btn" href="https://www.linkedin.com/in/muhammad-moin-ul-hassan-ab701213b/">LinkedIn</a>
